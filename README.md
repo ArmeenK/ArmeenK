@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @ArmeenK
-- 👀 I’m interested in Web development, robotics and python
+- 👀 I’m interested in python, Machine learning and AI
 - 🌱 I’m currently learning python
-- 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me kaurarmeen2@gmail.com
 
 <!---
