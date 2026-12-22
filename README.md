@@ -8,6 +8,9 @@
 - 🌱 Currently learning **Python**
 - 🧪 Just getting started building real projects
 
+### 🏆 Achievements
+- **Best All Girls Team**, national level hackathon at Guru Nanak Dev Engineering College (2026)
+
 ### 💻 What I've Built So Far
 - 🌐 **Personal Website** — an early project from a few years back
 - ⛅ **Weather API Project** — using APIs and web scraping to pull weather data and find the hottest locations
