@@ -1,4 +1,4 @@
-<img src="banner.gif" width="100%" alt="Armeen Kaur: pixel art black cat coding on a rooftop at night" />
+<img src="banner-v2.gif" width="100%" alt="Armeen Kaur: pixel art black cat coding on a rooftop at night" />
  
 ### 🌙 About Me
 Still discovering where I want to go. Currently exploring **Python, AI and cybersecurity**, and building projects, one bug at a time.
