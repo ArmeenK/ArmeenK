@@ -29,5 +29,3 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2EA043&height=100&section=footer" width="100%" />
