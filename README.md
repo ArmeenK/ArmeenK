@@ -1,7 +1,7 @@
 <img src="banner.gif" width="100%" alt="Armeen Kaur: pixel art black cat coding on a rooftop at night" />
  
 ### 🌙 About Me
-Python learner working towards becoming an **ML engineer**. Just getting started building real projects, one bug at a time.
+Still discovering where I want to go. Currently exploring **Python, AI and cybersecurity**, and building projects, one bug at a time.
  
 ### 🏆 Achievement Unlocked
 **Best All Girls Team** at a national level hackathon, Guru Nanak Dev Engineering College (2026)
