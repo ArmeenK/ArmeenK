@@ -11,7 +11,6 @@
 
 ### 🏆 Achievements
 - **Best All Girls Team**, national level hackathon at Guru Nanak Dev Engineering College (2026)
-
 <br clear="right" />
 
 ### 💻 What I've Built So Far
