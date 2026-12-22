@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF00&center=true&vCenter=true&background=000000&width=600&lines=Hello%2C+I'm+Armeen;I+break+things+in+Python;Then+I+fix+them" alt="typing"/>
 </p>
 <!--h1 align="center">Hi, I'm Armeen 👋</h1>-->
-
+<img src="hackercat.gif" width="220" align="right" alt="Pixel art black cat in a hoodie, hacking" />
 ### 🚀 About Me
 - 🔭 Interested in **Python, Machine Learning, and AI**
 - 🌱 Currently learning **Python**
@@ -26,7 +26,7 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2EA043&height=100&section=footer" width="100%" />
 <!---
 ArmeenK/ArmeenK is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
